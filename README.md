@@ -20,4 +20,5 @@ SalePrice: Target variable (to be predicted)
 
 📋 Future Improvements Hyperparameter tuning for optimized performance Feature engineering to create new predictive variables Experiment with gradient boosting models (XGBoost, LightGBM) Develop a Streamlit web application for interactive predictions
 
-👨‍💻 Author Devika Polavarapu yeluguriprasanna@gmail.com
+👨‍💻 Author Yeluguri Gnana Prasanna 
+yeluguriprasanna@gmail.com
